@@ -2,7 +2,7 @@
 
 Computer engineering student at **Boston University** (concentration in nanotechnology, class of 2029). I build rocket avionics, embedded firmware and tools for finding security flaws.
 
-**Portfolio:** [danicacatoni.github.io](https://danicacatoni.github.io) · 📫 **danica.catoni@gmail.com**
+**Portfolio:** [danicacatoni.github.io](https://danicacatoni.github.io)
 
 ---
 
